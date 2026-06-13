@@ -54,10 +54,7 @@ def sign_up(ID, Password):
             try:
                 with open(path, "w", encoding="utf-8") as I:
                     I.write(Password)
-<<<<<<< HEAD
                 otp_generate()
-=======
->>>>>>> fd6990f57431a55e03784e3ef8aa79cd815614c0
                 return True
             except:
                 print("error, try again")
